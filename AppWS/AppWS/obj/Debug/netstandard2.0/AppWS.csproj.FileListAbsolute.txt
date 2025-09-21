@@ -1,0 +1,15 @@
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\bin\Debug\netstandard2.0\AppWS.deps.json
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\bin\Debug\netstandard2.0\AppWS.dll
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\bin\Debug\netstandard2.0\ref\AppWS.dll
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\bin\Debug\netstandard2.0\AppWS.pdb
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\AppWS.csproj.AssemblyReference.cache
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\AppWS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\AppWS.AssemblyInfoInputs.cache
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\AppWS.AssemblyInfo.cs
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\AppWS.csproj.CoreCompileInputs.cache
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\AppWS.dll
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\refint\AppWS.dll
+C:\Users\Jonas\source\repos\AppWS\AppWS\AppWS\obj\Debug\netstandard2.0\AppWS.pdb

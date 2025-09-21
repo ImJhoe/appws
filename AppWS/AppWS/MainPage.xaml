@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppWS.MainPage">
+
+    <StackLayout Padding="10">
+        <Grid Padding="5" ColumnSpacing="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="1*" />
+            </Grid.ColumnDefinitions>
+
+            <Label Text="Marca" FontSize="18" FontAttributes="Bold" Grid.Column="0"/>
+            <Label Text="Modelo" FontSize="18" FontAttributes="Bold" Grid.Column="1"/>
+            <Label Text="Año" FontSize="18" FontAttributes="Bold" Grid.Column="2"/>
+        </Grid>
+
+        <!-- Lista de Autos -->
+        <ListView x:Name="AutoListView" HasUnevenRows="True">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Grid Padding="5" ColumnSpacing="10">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="1*" />
+                                <ColumnDefinition Width="1*" />
+                                <ColumnDefinition Width="1*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Label Text="{Binding Marca}" FontSize="16" Grid.Column="0"/>
+                            <Label Text="{Binding Modelo}" FontSize="16" Grid.Column="1"/>
+                            <Label Text="{Binding Anio}" FontSize="16" Grid.Column="2"/>
+                        </Grid>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Button Text="Agregar Auto" Clicked="AddAuto" />
+        <Button Text="Actualizar Auto" Clicked="UpdateAuto" />
+        <Button Text="Eliminar Auto" Clicked="DeleteAuto" />
+    </StackLayout>
+
+</ContentPage>
